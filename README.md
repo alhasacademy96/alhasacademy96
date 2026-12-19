@@ -1,5 +1,3 @@
-<h1 align="center">Ibrahim Alhas</h1>
-
 <p align="center">
   <samp>
     Software Engineer with a background in research software, artificial intelligence, full-stack development, and game development. My work spans Python, Django, C++, C#, cloud infrastructure, data-processing pipelines, and AI/LLM-powered applications.
